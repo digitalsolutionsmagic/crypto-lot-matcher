@@ -1,0 +1,4 @@
+account,asset,date,units,proceeds_usd
+Exchange-A,BTC,2026-08-04,1.0,3100.00
+Exchange-A,ETH,2026-09-01,1.5,5400.00
+Wallet-B,BTC,2026-09-18,0.2,640.00
