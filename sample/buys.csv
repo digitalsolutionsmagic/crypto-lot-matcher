@@ -1,0 +1,5 @@
+account,asset,date,units,cost_usd
+Exchange-A,BTC,2025-05-20,0.5,1250.00
+Exchange-A,BTC,2026-03-01,1.0,2600.00
+Exchange-A,ETH,2026-01-10,4.0,12000.00
+Wallet-B,BTC,2026-02-02,0.25,700.00
